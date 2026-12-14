@@ -1,0 +1,7 @@
+Total Vendors = DISTINCTCOUNT(Vendors[VENDOR_ID])
+
+Active Vendors = COALESCE(CALCULATE([Total Vendors], Vendors[STATUS] = "ACTIVE"), 0)
+
+Inactive Vendors = COALESCE(CALCULATE([Total Vendors], Vendors[STATUS] = "INACTIVE"), 0)
+
+Active Share = DIVIDE([Active Vendors], [Total Vendors], 0)

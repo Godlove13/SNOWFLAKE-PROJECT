@@ -1,0 +1,10 @@
+event_id,vendor_id,revision,operation,vendor_name
+e1,A,1,CREATE,Summit
+e2,B,1,CREATE,River
+e3,C,1,CREATE,Vista
+e4,A,3,UPDATE,Summit Parts
+e4,A,3,UPDATE,Summit Parts
+e5,B,2,INACTIVATE,River
+e6,C,3,DELETE,
+e7,A,4,UPDATE,
+e8,C,2,UPDATE,Vista Old

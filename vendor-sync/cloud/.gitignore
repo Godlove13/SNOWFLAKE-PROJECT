@@ -1,0 +1,4 @@
+vendor_dbt/
+logs/
+.venv/
+.user.yml
