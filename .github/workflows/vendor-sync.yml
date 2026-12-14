@@ -1,0 +1,16 @@
+name: Vendor SQL tests
+on:
+  push:
+    paths: ['vendor-sync/**', '.github/workflows/vendor-sync.yml']
+  pull_request:
+    paths: ['vendor-sync/**', '.github/workflows/vendor-sync.yml']
+permissions:
+  contents: read
+jobs:
+  models:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify SQL models and replay safety
+        working-directory: vendor-sync
+        run: python3 test.py
